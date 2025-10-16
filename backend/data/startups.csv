@@ -1,0 +1,739 @@
+state,city,startup_name,employees,investment_crore,profit_loss,year
+Karnataka,Bangalore,TechNova_001,120,15,profit,2023
+Karnataka,Bangalore,GreenAI_002,80,12,loss,2022
+Karnataka,Bangalore,CloudEdge_003,200,30,profit,2023
+Karnataka,Bangalore,Finovate_004,95,18,profit,2022
+Karnataka,Bangalore,MediBot_005,60,9,loss,2021
+Karnataka,Bangalore,EduSphere_006,110,22,profit,2023
+Karnataka,Bangalore,LogiFlow_007,140,25,profit,2024
+Karnataka,Bangalore,AgriDrone_008,45,7,loss,2022
+Karnataka,Bangalore,CyberShield_009,130,28,profit,2023
+Karnataka,Bangalore,TextileAI_010,50,6,loss,2021
+Karnataka,Mysore,HerbalTech_011,30,4,loss,2022
+Karnataka,Mysore,EduLabs_012,70,10,profit,2023
+Karnataka,Mangalore,MarineAI_013,40,5,loss,2023
+Karnataka,Hubli,SmartGrid_014,35,6,profit,2024
+Karnataka,Belgaum,AgriLink_015,42,6,loss,2023
+Karnataka,Davangere,TextileHub_016,48,7,loss,2022
+Karnataka,Bellary,MineralAI_017,65,10,profit,2024
+Karnataka,Shimoga,ForestTech_018,38,5,loss,2023
+Karnataka,Tumkur,EduRural_019,55,8,profit,2023
+Karnataka,Bangalore,QuantumLabs_020,250,40,profit,2025
+Karnataka,Bangalore,AIForge_021,220,35,profit,2025
+Karnataka,Bangalore,NeuroHealth_022,180,30,profit,2025
+Karnataka,Bangalore,SpaceEdge_023,300,50,profit,2025
+Karnataka,Bangalore,FinSecure_024,110,17,profit,2023
+Karnataka,Bangalore,GreenMobility_025,90,14,loss,2023
+Karnataka,Bangalore,CloudRetail_026,150,20,profit,2024
+Karnataka,Bangalore,FoodChain_027,75,11,loss,2022
+Karnataka,Bangalore,AutoDrive_028,220,35,profit,2023
+Karnataka,Bangalore,EdTechPro_029,100,16,profit,2023
+Karnataka,Bangalore,RoboWorks_030,90,14,profit,2023
+Karnataka,Bangalore,DataSphere_031,60,8,loss,2021
+Karnataka,Bangalore,MediCare_032,180,22,profit,2022
+Karnataka,Bangalore,FinEdge_033,200,25,profit,2023
+Maharashtra,Mumbai,FinEdge_034,200,25,profit,2023
+Maharashtra,Mumbai,MediCare_035,180,22,profit,2022
+Maharashtra,Mumbai,DataSphere_036,60,8,loss,2021
+Maharashtra,Mumbai,RoboWorks_037,90,14,profit,2023
+Maharashtra,Mumbai,CloudRetail_038,150,20,profit,2024
+Maharashtra,Mumbai,FoodChain_039,75,11,loss,2022
+Maharashtra,Mumbai,AutoDrive_040,220,35,profit,2023
+Maharashtra,Mumbai,EdTechPro_041,100,16,profit,2023
+Maharashtra,Mumbai,FinSecure_042,110,17,profit,2023
+Maharashtra,Mumbai,GreenMobility_043,90,14,loss,2023
+Maharashtra,Mumbai,AIResearch_044,200,32,profit,2024
+Maharashtra,Mumbai,SmartGov_045,180,28,profit,2024
+Maharashtra,Mumbai,InnoHealth_046,150,20,profit,2023
+Maharashtra,Mumbai,EduFuture_047,70,10,loss,2022
+Maharashtra,Pune,CodeCraft_048,85,13,profit,2023
+Maharashtra,Pune,GreenBuild_049,55,9,loss,2022
+Maharashtra,Pune,HealthAI_050,120,19,profit,2024
+Maharashtra,Pune,LogiTech_051,90,15,profit,2023
+Maharashtra,Pune,AgriNova_052,50,8,profit,2023
+Maharashtra,Pune,SmartTextile_053,60,9,loss,2022
+Maharashtra,Nagpur,AgriLink_054,40,6,loss,2023
+Maharashtra,Nashik,WineTech_055,30,5,profit,2024
+Maharashtra,Aurangabad,TextileHub_056,50,7,loss,2022
+Maharashtra,Solapur,TextileAI_057,55,8,loss,2023
+Maharashtra,Kolhapur,EdTechWest_058,65,10,profit,2024
+Maharashtra,Amravati,AgriVidarbha_059,45,7,loss,2023
+Maharashtra,Nanded,FinMarathwada_060,70,11,profit,2024
+Maharashtra,Latur,EdTechLatur_061,50,8,profit,2023
+Maharashtra,Dhule,LogiNorth_062,60,9,loss,2022
+Maharashtra,Mumbai,QuantumMumbai_063,260,42,profit,2025
+Maharashtra,Mumbai,CyberDefence_064,200,32,profit,2025
+Maharashtra,Pune,RoboticsPune_065,190,28,profit,2025
+Maharashtra,Pune,BioMedPune_066,140,22,profit,2025
+Delhi,New Delhi,InnoHealth_067,150,20,profit,2023
+Delhi,New Delhi,EduFuture_068,70,10,loss,2022
+Delhi,New Delhi,SmartGov_069,180,28,profit,2024
+Delhi,New Delhi,FinSecure_070,110,17,profit,2023
+Delhi,New Delhi,GreenMobility_071,90,14,loss,2023
+Delhi,New Delhi,AIResearch_072,200,32,profit,2024
+Delhi,Gurugram,CloudPay_073,160,26,profit,2023
+Delhi,Gurugram,MediScan_074,80,12,loss,2022
+Delhi,Noida,EdTechNow_075,95,15,profit,2023
+Delhi,Noida,LogiChain_076,110,18,profit,2024
+Delhi,Faridabad,AutoHaryana_077,90,14,profit,2024
+Delhi,Ghaziabad,SmartCityAI_078,85,13,profit,2024
+Delhi,New Delhi,NeuroHealth_079,180,30,profit,2025
+Delhi,New Delhi,QuantumDelhi_080,250,40,profit,2025
+Delhi,Gurugram,FinHaryana_081,130,20,profit,2023
+Delhi,Noida,CloudNoida_082,120,19,profit,2023
+Tamil Nadu,Chennai,AutoAI_083,110,18,profit,2023
+Tamil Nadu,Chennai,PharmaBot_084,130,21,profit,2024
+Tamil Nadu,Chennai,TextileX_085,40,5,loss,2021
+Tamil Nadu,Chennai,FishTech_086,35,6,loss,2022
+Tamil Nadu,Coimbatore,AgriNova_087,50,8,profit,2023
+Tamil Nadu,Coimbatore,SmartTextile_088,60,9,loss,2022
+Tamil Nadu,Madurai,EduRural_089,45,7,profit,2023
+Tamil Nadu,Salem,SteelAI_090,70,11,profit,2024
+Tamil Nadu,Tiruchirappalli,EdTechTN_091,65,10,profit,2023
+Tamil Nadu,Vellore,MedTech_092,80,12,profit,2024
+Tamil Nadu,Thoothukudi,PortAI_093,55,9,loss,2023
+Tamil Nadu,Erode,TextileAI_094,60,9,loss,2022
+Tamil Nadu,Chennai,RoboticsTN_095,190,28,profit,2025
+Tamil Nadu,Chennai,MarineBio_096,90,15,profit,2025
+Telangana,Hyderabad,PharmaAI_097,130,24,profit,2023
+Telangana,Hyderabad,CyberShield_098,100,16,loss,2022
+Telangana,Hyderabad,Finova_099,140,22,profit,2023
+Telangana,Hyderabad,HealthGrid_100,90,14,profit,2024
+Telangana,Hyderabad,EdTechSouth_101,80,12,loss,2023
+Telangana,Warangal,AgriTech_102,40,6,profit,2024
+Telangana,Karimnagar,LogiHub_103,50,8,loss,2022
+Telangana,Nizamabad,EdTechTel_104,55,8,profit,2023
+Telangana,Khammam,AgriEast_105,45,7,loss,2023
+Telangana,Hyderabad,AIForge_106,220,35,profit,2025
+Telangana,Hyderabad,GreenSteel_107,100,16,profit,2025
+Gujarat,Ahmedabad,LogiChain_108,90,13,profit,2023
+Gujarat,Ahmedabad,ChemAI_109,110,17,profit,2024
+Gujarat,Surat,FashionTech_110,60,9,loss,2022
+Gujarat,Vadodara,EdTechGuj_111,70,10,profit,2023
+Gujarat,Rajkot,AutoPartsAI_112,80,12,loss,2023
+Gujarat,Gandhinagar,GreenEnergy_113,100,16,profit,2024
+Gujarat,Surendranagar,AgriGuj_114,45,7,loss,2023
+Gujarat,Bhavnagar,PortTech_115,65,10,profit,2024
+Gujarat,Jamnagar,RefineryAI_116,90,14,profit,2023
+Gujarat,Ahmedabad,SolarGrid_117,120,20,profit,2025
+Gujarat,Surat,TextileFuture_118,70,11,loss,2024
+West Bengal,Kolkata,EdTechHub_119,80,11,profit,2023
+West Bengal,Kolkata,GreenBuild_120,50,6,loss,2021
+West Bengal,Kolkata,FinBengal_121,90,14,profit,2024
+West Bengal,Siliguri,AgriHills_122,35,5,loss,2023
+West Bengal,Asansol,SteelTech_123,60,9,profit,2024
+West Bengal,Durgapur,EdTechWestBengal_124,55,8,profit,2023
+West Bengal,Howrah,LogiHowrah_125,70,11,loss,2022
+West Bengal,Kolkata,BioMedWB_126,140,22,profit,2025
+West Bengal,Kolkata,TeaTech_127,50,8,profit,2024
+Rajasthan,Jaipur,TourismAI_128,70,10,profit,2023
+Rajasthan,Jaipur,HandicraftX_129,40,6,loss,2022
+Rajasthan,Jodhpur,DesertAgri_130,30,5,profit,2024
+Rajasthan,Udaipur,HeritageTech_131,50,8,loss,2023
+Rajasthan,Kota,EdTechRaj_132,60,9,profit,2023
+Rajasthan,Bikaner,AgriDesert_133,35,6,loss,2023
+Rajasthan,Ajmer,TourismHeritage_134,45,7,profit,2024
+Rajasthan,Jaipur,DesertSolar_135,80,13,profit,2025
+Madhya Pradesh,Indore,AgriMP_136,60,9,profit,2023
+Madhya Pradesh,Bhopal,EdTechCentral_137,70,11,profit,2024
+Madhya Pradesh,Jabalpur,LogiMP_138,45,7,loss,2022
+Madhya Pradesh,Gwalior,DefenseAI_139,85,13,profit,2024
+Madhya Pradesh,Sagar,AgriCentral_140,50,8,loss,2023
+Madhya Pradesh,Ujjain,HeritageEd_141,55,8,profit,2023
+Uttar Pradesh,Lucknow,FinUP_142,100,16,profit,2023
+Uttar Pradesh,Kanpur,TextileUP_143,55,8,loss,2022
+Uttar Pradesh,Varanasi,HeritageAI_144,60,9,profit,2024
+Uttar Pradesh,Noida,CloudNoida_145,120,19,profit,2023
+Uttar Pradesh,Ghaziabad,SmartCityAI_146,85,13,profit,2024
+Uttar Pradesh,Agra,TourismAI_147,70,11,profit,2023
+Uttar Pradesh,Prayagraj,EdTechUP_148,65,10,profit,2024
+Uttar Pradesh,Lucknow,AgriUP_149,50,8,loss,2023
+Uttar Pradesh,Noida,QuantumNoida_150,260,42,profit,2025
+Kerala,Thiruvananthapuram,FishAI_151,50,8,profit,2023
+Kerala,Kochi,PortTech_152,70,11,profit,2024
+Kerala,Kozhikode,EdTechKerala_153,60,9,loss,2022
+Kerala,Thrissur,AgriKerala_154,45,7,profit,2023
+Kerala,Kannur,TextileNorth_155,50,8,loss,2023
+Kerala,Thiruvananthapuram,MarineBio_156,90,15,profit,2025
+Punjab,Chandigarh,AgriPunjab_157,65,10,profit,2023
+Punjab,Ludhiana,TextilePunjab_158,75,12,loss,2023
+Punjab,Amritsar,TourismPunjab_159,50,8,profit,2024
+Punjab,Jalandhar,SportsTech_160,60,9,profit,2023
+Punjab,Patiala,EdTechPunjab_161,55,8,loss,2022
+Punjab,Chandigarh,AgriDronePunjab_162,70,11,profit,2025
+Haryana,Gurugram,FinHaryana_163,130,20,profit,2023
+Haryana,Faridabad,AutoHaryana_164,90,14,profit,2024
+Haryana,Panchkula,EdTechHry_165,60,9,loss,2022
+Haryana,Ambala,DefenseTech_166,85,13,profit,2024
+Haryana,Karnal,AgriHaryana_167,50,8,loss,2023
+Haryana,Gurugram,CyberDefence_168,200,32,profit,2025
+Bihar,Patna,AgriBihar_169,40,6,loss,2023
+Bihar,Gaya,EdTechBihar_170,35,5,profit,2024
+Bihar,Muzaffarpur,AgriNorthBihar_171,42,6,loss,2023
+Bihar,Bhagalpur,SilkTech_172,48,7,loss,2022
+Bihar,Patna,RuralEdTech_173,60,9,loss,2025
+Odisha,Bhubaneswar,SteelAI_174,80,12,profit,2023
+Odisha,Cuttack,FishTech_175,45,7,loss,2022
+Odisha,Rourkela,SteelTech_176,90,14,profit,2024
+Odisha,Sambalpur,AgriWestOdisha_177,40,6,loss,2023
+Odisha,Bhubaneswar,GreenSteel_178,100,16,profit,2025
+Assam,Guwahati,TeaTech_179,50,8,profit,2024
+Assam,Dibrugarh,AgriAssam_180,40,6,loss,2023
+Assam,Silchar,TextileAssam_181,45,7,loss,2022
+Assam,Guwahati,BambooAI_182,50,8,profit,2025
+Jharkhand,Ranchi,MineralAI_183,70,11,profit,2023
+Jharkhand,Jamshedpur,SteelJharkhand_184,90,14,profit,2024
+Jharkhand,Dhanbad,CoalTech_185,80,12,loss,2023
+Jharkhand,Ranchi,GreenMining_186,85,14,profit,2025
+Chhattisgarh,Raipur,AgriCG_187,50,8,loss,2022
+Chhattisgarh,Bhilai,SteelTechCG_188,80,12,profit,2023
+Chhattisgarh,Raipur,AgriDroneCG_189,55,9,profit,2025
+Goa,Panaji,TourismGoa_190,40,6,profit,2024
+Goa,Margao,BeachTech_191,30,5,loss,2023
+Goa,Panaji,SmartTourism_192,45,7,profit,2025
+Uttarakhand,Dehradun,EdTechHills_193,50,8,profit,2023
+Uttarakhand,Nainital,TourismAI_194,40,6,loss,2022
+Uttarakhand,Dehradun,MountainAI_195,60,10,profit,2025
+Himachal Pradesh,Shimla,TourismHP_196,45,7,profit,2024
+Himachal Pradesh,Dharamshala,AgriHP_197,35,5,loss,2023
+Himachal Pradesh,Shimla,SnowTech_198,50,8,profit,2025
+Andhra Pradesh,Visakhapatnam,PortAI_199,70,11,profit,2023
+Andhra Pradesh,Vijayawada,AgriAP_200,55,8,loss,2023
+Andhra Pradesh,Tirupati,HeritageTech_201,50,8,profit,2024
+Andhra Pradesh,Visakhapatnam,SteelAI_202,85,13,profit,2024
+Andhra Pradesh,Guntur,ChiliTech_203,40,6,loss,2023
+Andhra Pradesh,Visakhapatnam,MarineBio_204,80,12,profit,2025
+Arunachal Pradesh,Itanagar,ForestAI_205,30,5,profit,2024
+Arunachal Pradesh,Bomdila,AgriHills_206,28,4,loss,2023
+Manipur,Imphal,HandicraftAI_207,35,6,profit,2024
+Manipur,Imphal,TextileManipur_208,32,5,loss,2023
+Meghalaya,Shillong,AgriMeghalaya_209,38,6,profit,2024
+Meghalaya,Tura,ForestTech_210,30,5,loss,2023
+Mizoram,Aizawl,BambooTech_211,32,5,profit,2024
+Nagaland,Kohima,AgriNaga_212,30,5,loss,2023
+Tripura,Agartala,HandicraftTripura_213,35,6,profit,2024
+Sikkim,Gangtok,MountainAgri_214,28,4,profit,2024
+Sikkim,Gangtok,TourismSikkim_215,30,5,loss,2023
+Karnataka,Bangalore,Finovate_216,98,19,profit,2023
+Karnataka,Bangalore,MediBot_217,62,10,loss,2022
+Karnataka,Mysore,EduLabs_218,72,11,profit,2023
+Maharashtra,Mumbai,CloudRetail_219,155,21,profit,2024
+Maharashtra,Pune,HealthAI_220,125,20,profit,2024
+Delhi,New Delhi,SmartGov_221,185,29,profit,2024
+Tamil Nadu,Chennai,PharmaBot_222,135,22,profit,2024
+Telangana,Hyderabad,HealthGrid_223,95,15,profit,2024
+Gujarat,Ahmedabad,ChemAI_224,115,18,profit,2024
+West Bengal,Kolkata,FinBengal_225,95,15,profit,2024
+Rajasthan,Jaipur,TourismAI_226,75,11,profit,2023
+Madhya Pradesh,Bhopal,EdTechCentral_227,75,12,profit,2024
+Uttar Pradesh,Noida,CloudNoida_228,125,20,profit,2023
+Kerala,Kochi,PortTech_229,75,12,profit,2024
+Punjab,Chandigarh,AgriPunjab_230,70,11,profit,2023
+Haryana,Gurugram,FinHaryana_231,135,21,profit,2023
+Bihar,Patna,AgriBihar_232,42,7,loss,2023
+Odisha,Bhubaneswar,SteelAI_233,85,13,profit,2023
+Assam,Guwahati,TeaTech_234,55,9,profit,2024
+Jharkhand,Ranchi,MineralAI_235,75,12,profit,2023
+Chhattisgarh,Bhilai,SteelTechCG_236,85,13,profit,2023
+Goa,Panaji,TourismGoa_237,45,7,profit,2024
+Uttarakhand,Dehradun,EdTechHills_238,55,9,profit,2023
+Himachal Pradesh,Shimla,TourismHP_239,50,8,profit,2024
+Andhra Pradesh,Visakhapatnam,PortAI_240,75,12,profit,2023
+Arunachal Pradesh,Itanagar,ForestAI_241,35,6,profit,2024
+Manipur,Imphal,HandicraftAI_242,40,7,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_243,42,7,profit,2024
+Mizoram,Aizawl,BambooTech_244,38,6,profit,2024
+Nagaland,Kohima,AgriNaga_245,35,6,loss,2023
+Tripura,Agartala,HandicraftTripura_246,40,7,profit,2024
+Sikkim,Gangtok,MountainAgri_247,35,6,profit,2024
+Karnataka,Bangalore,GreenAI_248,85,13,loss,2023
+Karnataka,Bangalore,TextileAI_249,55,7,loss,2022
+Maharashtra,Mumbai,FoodChain_250,80,12,loss,2023
+Maharashtra,Pune,GreenBuild_251,60,10,loss,2023
+Delhi,New Delhi,GreenMobility_252,95,15,loss,2023
+Tamil Nadu,Chennai,FishTech_253,40,7,loss,2023
+Telangana,Hyderabad,CyberShield_254,105,17,loss,2023
+Gujarat,Surat,FashionTech_255,65,10,loss,2023
+West Bengal,Kolkata,GreenBuild_256,55,7,loss,2022
+Rajasthan,Jaipur,HandicraftX_257,45,7,loss,2023
+Madhya Pradesh,Jabalpur,LogiMP_258,50,8,loss,2023
+Uttar Pradesh,Kanpur,TextileUP_259,60,9,loss,2023
+Kerala,Kozhikode,EdTechKerala_260,65,10,loss,2023
+Punjab,Ludhiana,TextilePunjab_261,80,13,loss,2023
+Haryana,Panchkula,EdTechHry_262,65,10,loss,2023
+Bihar,Gaya,EdTechBihar_263,40,6,profit,2024
+Odisha,Cuttack,FishTech_264,50,8,loss,2023
+Assam,Dibrugarh,AgriAssam_265,45,7,loss,2023
+Jharkhand,Dhanbad,CoalTech_266,85,13,loss,2023
+Chhattisgarh,Raipur,AgriCG_267,55,9,loss,2023
+Goa,Margao,BeachTech_268,35,6,loss,2023
+Uttarakhand,Nainital,TourismAI_269,45,7,loss,2023
+Himachal Pradesh,Dharamshala,AgriHP_270,40,6,loss,2023
+Andhra Pradesh,Vijayawada,AgriAP_271,60,9,loss,2023
+Arunachal Pradesh,Bomdila,AgriHills_272,35,6,loss,2023
+Manipur,Imphal,TextileManipur_273,38,6,loss,2023
+Meghalaya,Tura,ForestTech_274,35,6,loss,2023
+Mizoram,Aizawl,BambooTech_275,35,6,loss,2023
+Nagaland,Kohima,AgriNaga_276,32,5,loss,2023
+Tripura,Agartala,HandicraftTripura_277,38,6,loss,2023
+Sikkim,Gangtok,TourismSikkim_278,35,6,loss,2023
+Karnataka,Bangalore,CloudEdge_279,210,32,profit,2024
+Karnataka,Bangalore,EduSphere_280,115,23,profit,2024
+Maharashtra,Mumbai,AutoDrive_281,230,37,profit,2024
+Maharashtra,Mumbai,EdTechPro_282,105,17,profit,2024
+Delhi,New Delhi,AIResearch_283,210,34,profit,2024
+Tamil Nadu,Chennai,AutoAI_284,115,19,profit,2024
+Telangana,Hyderabad,Finova_285,145,23,profit,2024
+Gujarat,Ahmedabad,GreenEnergy_286,105,17,profit,2024
+West Bengal,Kolkata,SteelTech_287,65,10,profit,2024
+Rajasthan,Jodhpur,DesertAgri_288,35,6,profit,2024
+Madhya Pradesh,Indore,AgriMP_289,65,10,profit,2024
+Uttar Pradesh,Varanasi,HeritageAI_290,65,10,profit,2024
+Kerala,Thrissur,AgriKerala_291,50,8,profit,2024
+Punjab,Amritsar,TourismPunjab_292,55,9,profit,2024
+Haryana,Ambala,DefenseTech_293,90,14,profit,2024
+Bihar,Muzaffarpur,AgriNorthBihar_294,48,7,loss,2024
+Odisha,Rourkela,SteelTech_295,95,15,profit,2024
+Assam,Silchar,TextileAssam_296,50,8,loss,2024
+Jharkhand,Jamshedpur,SteelJharkhand_297,95,15,profit,2024
+Chhattisgarh,Bhilai,SteelTechCG_298,85,13,profit,2024
+Goa,Panaji,SmartTourism_299,50,8,profit,2024
+Uttarakhand,Dehradun,MountainAI_300,65,11,profit,2024
+Himachal Pradesh,Shimla,SnowTech_301,55,9,profit,2024
+Andhra Pradesh,Tirupati,HeritageTech_302,55,9,profit,2024
+Arunachal Pradesh,Itanagar,ForestAI_303,40,7,profit,2024
+Manipur,Imphal,HandicraftAI_304,45,8,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_305,48,8,profit,2024
+Mizoram,Aizawl,BambooTech_306,42,7,profit,2024
+Nagaland,Kohima,AgriNaga_307,38,6,profit,2024
+Tripura,Agartala,HandicraftTripura_308,45,8,profit,2024
+Sikkim,Gangtok,MountainAgri_309,40,7,profit,2024
+Karnataka,Bangalore,QuantumLabs_310,260,42,profit,2025
+Karnataka,Bangalore,AIForge_311,230,37,profit,2025
+Maharashtra,Mumbai,SpaceEdge_312,310,52,profit,2025
+Maharashtra,Mumbai,NeuroHealth_313,190,31,profit,2025
+Delhi,New Delhi,QuantumDelhi_314,260,42,profit,2025
+Delhi,New Delhi,NeuroHealth_315,190,31,profit,2025
+Tamil Nadu,Chennai,RoboticsTN_316,200,30,profit,2025
+Telangana,Hyderabad,AIForge_317,230,37,profit,2025
+Gujarat,Ahmedabad,SolarGrid_318,130,22,profit,2025
+West Bengal,Kolkata,BioMedWB_319,150,24,profit,2025
+Rajasthan,Jaipur,DesertSolar_320,85,14,profit,2025
+Madhya Pradesh,Bhopal,EdTechCentral_321,80,13,profit,2025
+Uttar Pradesh,Noida,QuantumNoida_322,270,44,profit,2025
+Kerala,Thiruvananthapuram,MarineBio_323,95,16,profit,2025
+Punjab,Chandigarh,AgriDronePunjab_324,75,12,profit,2025
+Haryana,Gurugram,CyberDefence_325,210,34,profit,2025
+Bihar,Patna,RuralEdTech_326,65,10,loss,2025
+Odisha,Bhubaneswar,GreenSteel_327,110,18,profit,2025
+Assam,Guwahati,BambooAI_328,55,9,profit,2025
+Jharkhand,Ranchi,GreenMining_329,90,15,profit,2025
+Chhattisgarh,Raipur,AgriDroneCG_330,60,10,profit,2025
+Goa,Panaji,SmartTourism_331,50,8,profit,2025
+Uttarakhand,Dehradun,MountainAI_332,65,11,profit,2025
+Himachal Pradesh,Shimla,SnowTech_333,55,9,profit,2025
+Andhra Pradesh,Visakhapatnam,MarineBio_334,85,13,profit,2025
+Arunachal Pradesh,Itanagar,ForestAI_335,45,8,profit,2025
+Manipur,Imphal,HandicraftAI_336,50,9,profit,2025
+Meghalaya,Shillong,AgriMeghalaya_337,52,9,profit,2025
+Mizoram,Aizawl,BambooTech_338,48,8,profit,2025
+Nagaland,Kohima,AgriNaga_339,42,7,profit,2025
+Tripura,Agartala,HandicraftTripura_340,50,9,profit,2025
+Sikkim,Gangtok,MountainAgri_341,45,8,profit,2025
+Karnataka,Bangalore,TechNova_342,125,16,profit,2023
+Karnataka,Bangalore,GreenAI_343,82,13,loss,2022
+Maharashtra,Mumbai,FinEdge_344,205,26,profit,2023
+Delhi,New Delhi,InnoHealth_345,155,21,profit,2023
+Tamil Nadu,Chennai,AutoAI_346,112,19,profit,2023
+Telangana,Hyderabad,PharmaAI_347,132,25,profit,2023
+Gujarat,Ahmedabad,LogiChain_348,92,14,profit,2023
+West Bengal,Kolkata,EdTechHub_349,82,12,profit,2023
+Rajasthan,Jaipur,TourismAI_350,72,11,profit,2023
+Madhya Pradesh,Indore,AgriMP_351,62,10,profit,2023
+Uttar Pradesh,Lucknow,FinUP_352,102,17,profit,2023
+Kerala,Thiruvananthapuram,FishAI_353,52,9,profit,2023
+Punjab,Chandigarh,AgriPunjab_354,67,11,profit,2023
+Haryana,Gurugram,FinHaryana_355,132,21,profit,2023
+Bihar,Patna,AgriBihar_356,42,7,loss,2023
+Odisha,Bhubaneswar,SteelAI_357,82,13,profit,2023
+Assam,Guwahati,TeaTech_358,52,9,profit,2024
+Jharkhand,Ranchi,MineralAI_359,72,12,profit,2023
+Chhattisgarh,Raipur,AgriCG_360,52,9,loss,2022
+Goa,Panaji,TourismGoa_361,42,7,profit,2024
+Uttarakhand,Dehradun,EdTechHills_362,52,9,profit,2023
+Himachal Pradesh,Shimla,TourismHP_363,47,8,profit,2024
+Andhra Pradesh,Visakhapatnam,PortAI_364,72,12,profit,2023
+Arunachal Pradesh,Itanagar,ForestAI_365,32,6,profit,2024
+Manipur,Imphal,HandicraftAI_366,37,7,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_367,40,7,profit,2024
+Mizoram,Aizawl,BambooTech_368,35,6,profit,2024
+Nagaland,Kohima,AgriNaga_369,32,6,loss,2023
+Tripura,Agartala,HandicraftTripura_370,37,7,profit,2024
+Sikkim,Gangtok,MountainAgri_371,32,6,profit,2024
+Karnataka,Bangalore,CloudEdge_372,205,31,profit,2023
+Maharashtra,Mumbai,CloudRetail_373,152,21,profit,2024
+Delhi,New Delhi,SmartGov_374,182,29,profit,2024
+Tamil Nadu,Chennai,PharmaBot_375,132,22,profit,2024
+Telangana,Hyderabad,HealthGrid_376,92,15,profit,2024
+Gujarat,Ahmedabad,ChemAI_377,112,18,profit,2024
+West Bengal,Kolkata,FinBengal_378,92,15,profit,2024
+Rajasthan,Jaipur,TourismAI_379,72,11,profit,2023
+Madhya Pradesh,Bhopal,EdTechCentral_380,72,12,profit,2024
+Uttar Pradesh,Noida,CloudNoida_381,122,20,profit,2023
+Kerala,Kochi,PortTech_382,72,12,profit,2024
+Punjab,Chandigarh,AgriPunjab_383,67,11,profit,2023
+Haryana,Gurugram,FinHaryana_384,132,21,profit,2023
+Bihar,Patna,AgriBihar_385,42,7,loss,2023
+Odisha,Bhubaneswar,SteelAI_386,82,13,profit,2023
+Assam,Guwahati,TeaTech_387,52,9,profit,2024
+Jharkhand,Ranchi,MineralAI_388,72,12,profit,2023
+Chhattisgarh,Bhilai,SteelTechCG_389,82,13,profit,2023
+Goa,Panaji,TourismGoa_390,42,7,profit,2024
+Uttarakhand,Dehradun,EdTechHills_391,52,9,profit,2023
+Himachal Pradesh,Shimla,TourismHP_392,47,8,profit,2024
+Andhra Pradesh,Visakhapatnam,PortAI_393,72,12,profit,2023
+Arunachal Pradesh,Itanagar,ForestAI_394,32,6,profit,2024
+Manipur,Imphal,HandicraftAI_395,37,7,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_396,40,7,profit,2024
+Mizoram,Aizawl,BambooTech_397,35,6,profit,2024
+Nagaland,Kohima,AgriNaga_398,32,6,loss,2023
+Tripura,Agartala,HandicraftTripura_399,37,7,profit,2024
+Sikkim,Gangtok,MountainAgri_400,32,6,profit,2024
+Karnataka,Bangalore,GreenAI_401,82,13,loss,2023
+Karnataka,Bangalore,TextileAI_402,52,7,loss,2022
+Maharashtra,Mumbai,FoodChain_403,77,12,loss,2023
+Maharashtra,Pune,GreenBuild_404,57,10,loss,2023
+Delhi,New Delhi,GreenMobility_405,92,15,loss,2023
+Tamil Nadu,Chennai,FishTech_406,37,7,loss,2023
+Telangana,Hyderabad,CyberShield_407,102,17,loss,2023
+Gujarat,Surat,FashionTech_408,62,10,loss,2023
+West Bengal,Kolkata,GreenBuild_409,52,7,loss,2022
+Rajasthan,Jaipur,HandicraftX_410,42,7,loss,2023
+Madhya Pradesh,Jabalpur,LogiMP_411,47,8,loss,2023
+Uttar Pradesh,Kanpur,TextileUP_412,57,9,loss,2023
+Kerala,Kozhikode,EdTechKerala_413,62,10,loss,2023
+Punjab,Ludhiana,TextilePunjab_414,77,13,loss,2023
+Haryana,Panchkula,EdTechHry_415,62,10,loss,2023
+Bihar,Gaya,EdTechBihar_416,37,6,profit,2024
+Odisha,Cuttack,FishTech_417,47,8,loss,2023
+Assam,Dibrugarh,AgriAssam_418,42,7,loss,2023
+Jharkhand,Dhanbad,CoalTech_419,82,13,loss,2023
+Chhattisgarh,Raipur,AgriCG_420,52,9,loss,2023
+Goa,Margao,BeachTech_421,32,6,loss,2023
+Uttarakhand,Nainital,TourismAI_422,42,7,loss,2023
+Himachal Pradesh,Dharamshala,AgriHP_423,37,6,loss,2023
+Andhra Pradesh,Vijayawada,AgriAP_424,57,9,loss,2023
+Arunachal Pradesh,Bomdila,AgriHills_425,32,6,loss,2023
+Manipur,Imphal,TextileManipur_426,35,6,loss,2023
+Meghalaya,Tura,ForestTech_427,32,6,loss,2023
+Mizoram,Aizawl,BambooTech_428,32,6,loss,2023
+Nagaland,Kohima,AgriNaga_429,29,5,loss,2023
+Tripura,Agartala,HandicraftTripura_430,35,6,loss,2023
+Sikkim,Gangtok,TourismSikkim_431,32,6,loss,2023
+Karnataka,Bangalore,CloudEdge_432,215,33,profit,2024
+Karnataka,Bangalore,EduSphere_433,118,24,profit,2024
+Maharashtra,Mumbai,AutoDrive_434,235,38,profit,2024
+Maharashtra,Mumbai,EdTechPro_435,108,18,profit,2024
+Delhi,New Delhi,AIResearch_436,215,35,profit,2024
+Tamil Nadu,Chennai,AutoAI_437,118,20,profit,2024
+Telangana,Hyderabad,Finova_438,148,24,profit,2024
+Gujarat,Ahmedabad,GreenEnergy_439,108,18,profit,2024
+West Bengal,Kolkata,SteelTech_440,68,11,profit,2024
+Rajasthan,Jodhpur,DesertAgri_441,38,7,profit,2024
+Madhya Pradesh,Indore,AgriMP_442,68,11,profit,2024
+Uttar Pradesh,Varanasi,HeritageAI_443,68,11,profit,2024
+Kerala,Thrissur,AgriKerala_444,53,9,profit,2024
+Punjab,Amritsar,TourismPunjab_445,58,10,profit,2024
+Haryana,Ambala,DefenseTech_446,93,15,profit,2024
+Bihar,Muzaffarpur,AgriNorthBihar_447,51,8,loss,2024
+Odisha,Rourkela,SteelTech_448,98,16,profit,2024
+Assam,Silchar,TextileAssam_449,53,9,loss,2024
+Jharkhand,Jamshedpur,SteelJharkhand_450,98,16,profit,2024
+Chhattisgarh,Bhilai,SteelTechCG_451,88,14,profit,2024
+Goa,Panaji,SmartTourism_452,53,9,profit,2024
+Uttarakhand,Dehradun,MountainAI_453,68,12,profit,2024
+Himachal Pradesh,Shimla,SnowTech_454,58,10,profit,2024
+Andhra Pradesh,Tirupati,HeritageTech_455,58,10,profit,2024
+Arunachal Pradesh,Itanagar,ForestAI_456,43,8,profit,2024
+Manipur,Imphal,HandicraftAI_457,48,9,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_458,51,9,profit,2024
+Mizoram,Aizawl,BambooTech_459,45,8,profit,2024
+Nagaland,Kohima,AgriNaga_460,40,7,profit,2024
+Tripura,Agartala,HandicraftTripura_461,48,9,profit,2024
+Sikkim,Gangtok,MountainAgri_462,43,8,profit,2024
+Karnataka,Bangalore,QuantumLabs_463,265,43,profit,2025
+Karnataka,Bangalore,AIForge_464,235,38,profit,2025
+Maharashtra,Mumbai,SpaceEdge_465,315,53,profit,2025
+Maharashtra,Mumbai,NeuroHealth_466,195,32,profit,2025
+Delhi,New Delhi,QuantumDelhi_467,265,43,profit,2025
+Delhi,New Delhi,NeuroHealth_468,195,32,profit,2025
+Tamil Nadu,Chennai,RoboticsTN_469,205,31,profit,2025
+Telangana,Hyderabad,AIForge_470,235,38,profit,2025
+Gujarat,Ahmedabad,SolarGrid_471,135,23,profit,2025
+West Bengal,Kolkata,BioMedWB_472,155,25,profit,2025
+Rajasthan,Jaipur,DesertSolar_473,88,15,profit,2025
+Madhya Pradesh,Bhopal,EdTechCentral_474,83,14,profit,2025
+Uttar Pradesh,Noida,QuantumNoida_475,275,45,profit,2025
+Kerala,Thiruvananthapuram,MarineBio_476,98,17,profit,2025
+Punjab,Chandigarh,AgriDronePunjab_477,78,13,profit,2025
+Haryana,Gurugram,CyberDefence_478,215,35,profit,2025
+Bihar,Patna,RuralEdTech_479,68,11,loss,2025
+Odisha,Bhubaneswar,GreenSteel_480,113,19,profit,2025
+Assam,Guwahati,BambooAI_481,58,10,profit,2025
+Jharkhand,Ranchi,GreenMining_482,93,16,profit,2025
+Chhattisgarh,Raipur,AgriDroneCG_483,63,11,profit,2025
+Goa,Panaji,SmartTourism_484,53,9,profit,2025
+Uttarakhand,Dehradun,MountainAI_485,68,12,profit,2025
+Himachal Pradesh,Shimla,SnowTech_486,58,10,profit,2025
+Andhra Pradesh,Visakhapatnam,MarineBio_487,88,14,profit,2025
+Arunachal Pradesh,Itanagar,ForestAI_488,48,9,profit,2025
+Manipur,Imphal,HandicraftAI_489,53,10,profit,2025
+Meghalaya,Shillong,AgriMeghalaya_490,55,10,profit,2025
+Mizoram,Aizawl,BambooTech_491,50,9,profit,2025
+Nagaland,Kohima,AgriNaga_492,45,8,profit,2025
+Tripura,Agartala,HandicraftTripura_493,53,10,profit,2025
+Sikkim,Gangtok,MountainAgri_494,48,9,profit,2025
+Karnataka,Bangalore,TechNova_495,128,17,profit,2023
+Karnataka,Bangalore,GreenAI_496,84,14,loss,2022
+Maharashtra,Mumbai,FinEdge_497,208,27,profit,2023
+Delhi,New Delhi,InnoHealth_498,158,22,profit,2023
+Tamil Nadu,Chennai,AutoAI_499,114,20,profit,2023
+Telangana,Hyderabad,PharmaAI_500,134,26,profit,2023
+Gujarat,Ahmedabad,LogiChain_501,94,15,profit,2023
+West Bengal,Kolkata,EdTechHub_502,84,13,profit,2023
+Rajasthan,Jaipur,TourismAI_503,74,12,profit,2023
+Madhya Pradesh,Indore,AgriMP_504,64,11,profit,2023
+Uttar Pradesh,Lucknow,FinUP_505,104,18,profit,2023
+Kerala,Thiruvananthapuram,FishAI_506,54,10,profit,2023
+Punjab,Chandigarh,AgriPunjab_507,69,12,profit,2023
+Haryana,Gurugram,FinHaryana_508,134,22,profit,2023
+Bihar,Patna,AgriBihar_509,44,8,loss,2023
+Odisha,Bhubaneswar,SteelAI_510,84,14,profit,2023
+Assam,Guwahati,TeaTech_511,54,10,profit,2024
+Jharkhand,Ranchi,MineralAI_512,74,13,profit,2023
+Chhattisgarh,Raipur,AgriCG_513,54,10,loss,2022
+Goa,Panaji,TourismGoa_514,44,8,profit,2024
+Uttarakhand,Dehradun,EdTechHills_515,54,10,profit,2023
+Himachal Pradesh,Shimla,TourismHP_516,49,9,profit,2024
+Andhra Pradesh,Visakhapatnam,PortAI_517,74,13,profit,2023
+Arunachal Pradesh,Itanagar,ForestAI_518,34,7,profit,2024
+Manipur,Imphal,HandicraftAI_519,39,8,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_520,42,8,profit,2024
+Mizoram,Aizawl,BambooTech_521,37,7,profit,2024
+Nagaland,Kohima,AgriNaga_522,34,7,loss,2023
+Tripura,Agartala,HandicraftTripura_523,39,8,profit,2024
+Sikkim,Gangtok,MountainAgri_524,34,7,profit,2024
+Karnataka,Bangalore,CloudEdge_525,208,32,profit,2023
+Maharashtra,Mumbai,CloudRetail_526,154,22,profit,2024
+Delhi,New Delhi,SmartGov_527,184,30,profit,2024
+Tamil Nadu,Chennai,PharmaBot_528,134,23,profit,2024
+Telangana,Hyderabad,HealthGrid_529,94,16,profit,2024
+Gujarat,Ahmedabad,ChemAI_530,114,19,profit,2024
+West Bengal,Kolkata,FinBengal_531,94,16,profit,2024
+Rajasthan,Jaipur,TourismAI_532,74,12,profit,2023
+Madhya Pradesh,Bhopal,EdTechCentral_533,74,13,profit,2024
+Uttar Pradesh,Noida,CloudNoida_534,124,21,profit,2023
+Kerala,Kochi,PortTech_535,74,13,profit,2024
+Punjab,Chandigarh,AgriPunjab_536,69,12,profit,2023
+Haryana,Gurugram,FinHaryana_537,134,22,profit,2023
+Bihar,Patna,AgriBihar_538,44,8,loss,2023
+Odisha,Bhubaneswar,SteelAI_539,84,14,profit,2023
+Assam,Guwahati,TeaTech_540,54,10,profit,2024
+Jharkhand,Ranchi,MineralAI_541,74,13,profit,2023
+Chhattisgarh,Bhilai,SteelTechCG_542,84,14,profit,2023
+Goa,Panaji,TourismGoa_543,44,8,profit,2024
+Uttarakhand,Dehradun,EdTechHills_544,54,10,profit,2023
+Himachal Pradesh,Shimla,TourismHP_545,49,9,profit,2024
+Andhra Pradesh,Visakhapatnam,PortAI_546,74,13,profit,2023
+Arunachal Pradesh,Itanagar,ForestAI_547,34,7,profit,2024
+Manipur,Imphal,HandicraftAI_548,39,8,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_549,42,8,profit,2024
+Mizoram,Aizawl,BambooTech_550,37,7,profit,2024
+Nagaland,Kohima,AgriNaga_551,34,7,loss,2023
+Tripura,Agartala,HandicraftTripura_552,39,8,profit,2024
+Sikkim,Gangtok,MountainAgri_553,34,7,profit,2024
+Karnataka,Bangalore,GreenAI_554,84,14,loss,2023
+Karnataka,Bangalore,TextileAI_555,54,8,loss,2022
+Maharashtra,Mumbai,FoodChain_556,79,13,loss,2023
+Maharashtra,Pune,GreenBuild_557,59,11,loss,2023
+Delhi,New Delhi,GreenMobility_558,94,16,loss,2023
+Tamil Nadu,Chennai,FishTech_559,39,8,loss,2023
+Telangana,Hyderabad,CyberShield_560,104,18,loss,2023
+Gujarat,Surat,FashionTech_561,64,11,loss,2023
+West Bengal,Kolkata,GreenBuild_562,54,8,loss,2022
+Rajasthan,Jaipur,HandicraftX_563,44,8,loss,2023
+Madhya Pradesh,Jabalpur,LogiMP_564,49,9,loss,2023
+Uttar Pradesh,Kanpur,TextileUP_565,59,10,loss,2023
+Kerala,Kozhikode,EdTechKerala_566,64,11,loss,2023
+Punjab,Ludhiana,TextilePunjab_567,79,14,loss,2023
+Haryana,Panchkula,EdTechHry_568,64,11,loss,2023
+Bihar,Gaya,EdTechBihar_569,39,7,profit,2024
+Odisha,Cuttack,FishTech_570,49,9,loss,2023
+Assam,Dibrugarh,AgriAssam_571,44,8,loss,2023
+Jharkhand,Dhanbad,CoalTech_572,84,14,loss,2023
+Chhattisgarh,Raipur,AgriCG_573,54,10,loss,2023
+Goa,Margao,BeachTech_574,34,7,loss,2023
+Uttarakhand,Nainital,TourismAI_575,44,8,loss,2023
+Himachal Pradesh,Dharamshala,AgriHP_576,39,7,loss,2023
+Andhra Pradesh,Vijayawada,AgriAP_577,59,10,loss,2023
+Arunachal Pradesh,Bomdila,AgriHills_578,34,7,loss,2023
+Manipur,Imphal,TextileManipur_579,37,7,loss,2023
+Meghalaya,Tura,ForestTech_580,34,7,loss,2023
+Mizoram,Aizawl,BambooTech_581,34,7,loss,2023
+Nagaland,Kohima,AgriNaga_582,31,6,loss,2023
+Tripura,Agartala,HandicraftTripura_583,37,7,loss,2023
+Sikkim,Gangtok,TourismSikkim_584,34,7,loss,2023
+Karnataka,Bangalore,CloudEdge_585,218,34,profit,2024
+Karnataka,Bangalore,EduSphere_586,120,25,profit,2024
+Maharashtra,Mumbai,AutoDrive_587,238,39,profit,2024
+Maharashtra,Mumbai,EdTechPro_588,110,19,profit,2024
+Delhi,New Delhi,AIResearch_589,218,36,profit,2024
+Tamil Nadu,Chennai,AutoAI_590,120,21,profit,2024
+Telangana,Hyderabad,Finova_591,150,25,profit,2024
+Gujarat,Ahmedabad,GreenEnergy_592,110,19,profit,2024
+West Bengal,Kolkata,SteelTech_593,70,12,profit,2024
+Rajasthan,Jodhpur,DesertAgri_594,40,8,profit,2024
+Madhya Pradesh,Indore,AgriMP_595,70,12,profit,2024
+Uttar Pradesh,Varanasi,HeritageAI_596,70,12,profit,2024
+Kerala,Thrissur,AgriKerala_597,55,10,profit,2024
+Punjab,Amritsar,TourismPunjab_598,60,11,profit,2024
+Haryana,Ambala,DefenseTech_599,95,16,profit,2024
+Bihar,Muzaffarpur,AgriNorthBihar_600,53,9,loss,2024
+Odisha,Rourkela,SteelTech_601,100,17,profit,2024
+Assam,Silchar,TextileAssam_602,55,10,loss,2024
+Jharkhand,Jamshedpur,SteelJharkhand_603,100,17,profit,2024
+Chhattisgarh,Bhilai,SteelTechCG_604,90,15,profit,2024
+Goa,Panaji,SmartTourism_605,55,10,profit,2024
+Uttarakhand,Dehradun,MountainAI_606,70,13,profit,2024
+Himachal Pradesh,Shimla,SnowTech_607,60,11,profit,2024
+Andhra Pradesh,Tirupati,HeritageTech_608,60,11,profit,2024
+Arunachal Pradesh,Itanagar,ForestAI_609,45,9,profit,2024
+Manipur,Imphal,HandicraftAI_610,50,10,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_611,53,10,profit,2024
+Mizoram,Aizawl,BambooTech_612,47,9,profit,2024
+Nagaland,Kohima,AgriNaga_613,42,8,profit,2024
+Tripura,Agartala,HandicraftTripura_614,50,10,profit,2024
+Sikkim,Gangtok,MountainAgri_615,45,9,profit,2024
+Karnataka,Bangalore,QuantumLabs_616,270,44,profit,2025
+Karnataka,Bangalore,AIForge_617,240,39,profit,2025
+Maharashtra,Mumbai,SpaceEdge_618,320,54,profit,2025
+Maharashtra,Mumbai,NeuroHealth_619,200,33,profit,2025
+Delhi,New Delhi,QuantumDelhi_620,270,44,profit,2025
+Delhi,New Delhi,NeuroHealth_621,200,33,profit,2025
+Tamil Nadu,Chennai,RoboticsTN_622,210,32,profit,2025
+Telangana,Hyderabad,AIForge_623,240,39,profit,2025
+Gujarat,Ahmedabad,SolarGrid_624,140,24,profit,2025
+West Bengal,Kolkata,BioMedWB_625,160,26,profit,2025
+Rajasthan,Jaipur,DesertSolar_626,90,16,profit,2025
+Madhya Pradesh,Bhopal,EdTechCentral_627,85,15,profit,2025
+Uttar Pradesh,Noida,QuantumNoida_628,280,46,profit,2025
+Kerala,Thiruvananthapuram,MarineBio_629,100,18,profit,2025
+Punjab,Chandigarh,AgriDronePunjab_630,80,14,profit,2025
+Haryana,Gurugram,CyberDefence_631,220,36,profit,2025
+Bihar,Patna,RuralEdTech_632,70,12,loss,2025
+Odisha,Bhubaneswar,GreenSteel_633,115,20,profit,2025
+Assam,Guwahati,BambooAI_634,60,11,profit,2025
+Jharkhand,Ranchi,GreenMining_635,95,17,profit,2025
+Chhattisgarh,Raipur,AgriDroneCG_636,65,12,profit,2025
+Goa,Panaji,SmartTourism_637,55,10,profit,2025
+Uttarakhand,Dehradun,MountainAI_638,70,13,profit,2025
+Himachal Pradesh,Shimla,SnowTech_639,60,11,profit,2025
+Andhra Pradesh,Visakhapatnam,MarineBio_640,90,15,profit,2025
+Arunachal Pradesh,Itanagar,ForestAI_641,50,10,profit,2025
+Manipur,Imphal,HandicraftAI_642,55,11,profit,2025
+Meghalaya,Shillong,AgriMeghalaya_643,57,11,profit,2025
+Mizoram,Aizawl,BambooTech_644,52,10,profit,2025
+Nagaland,Kohima,AgriNaga_645,47,9,profit,2025
+Tripura,Agartala,HandicraftTripura_646,55,11,profit,2025
+Sikkim,Gangtok,MountainAgri_647,50,10,profit,2025
+Karnataka,Bangalore,TechNova_648,130,18,profit,2023
+Karnataka,Bangalore,GreenAI_649,86,15,loss,2022
+Maharashtra,Mumbai,FinEdge_650,210,28,profit,2023
+Delhi,New Delhi,InnoHealth_651,160,23,profit,2023
+Tamil Nadu,Chennai,AutoAI_652,116,21,profit,2023
+Telangana,Hyderabad,PharmaAI_653,136,27,profit,2023
+Gujarat,Ahmedabad,LogiChain_654,96,16,profit,2023
+West Bengal,Kolkata,EdTechHub_655,86,14,profit,2023
+Rajasthan,Jaipur,TourismAI_656,76,13,profit,2023
+Madhya Pradesh,Indore,AgriMP_657,66,12,profit,2023
+Uttar Pradesh,Lucknow,FinUP_658,106,19,profit,2023
+Kerala,Thiruvananthapuram,FishAI_659,56,11,profit,2023
+Punjab,Chandigarh,AgriPunjab_660,71,13,profit,2023
+Haryana,Gurugram,FinHaryana_661,136,23,profit,2023
+Bihar,Patna,AgriBihar_662,46,9,loss,2023
+Odisha,Bhubaneswar,SteelAI_663,86,15,profit,2023
+Assam,Guwahati,TeaTech_664,56,11,profit,2024
+Jharkhand,Ranchi,MineralAI_665,76,14,profit,2023
+Chhattisgarh,Raipur,AgriCG_666,56,11,loss,2022
+Goa,Panaji,TourismGoa_667,46,9,profit,2024
+Uttarakhand,Dehradun,EdTechHills_668,56,11,profit,2023
+Himachal Pradesh,Shimla,TourismHP_669,51,10,profit,2024
+Andhra Pradesh,Visakhapatnam,PortAI_670,76,14,profit,2023
+Arunachal Pradesh,Itanagar,ForestAI_671,36,8,profit,2024
+Manipur,Imphal,HandicraftAI_672,41,9,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_673,44,9,profit,2024
+Mizoram,Aizawl,BambooTech_674,39,8,profit,2024
+Nagaland,Kohima,AgriNaga_675,36,8,loss,2023
+Tripura,Agartala,HandicraftTripura_676,41,9,profit,2024
+Sikkim,Gangtok,MountainAgri_677,36,8,profit,2024
+Karnataka,Bangalore,CloudEdge_678,210,33,profit,2023
+Maharashtra,Mumbai,CloudRetail_679,156,23,profit,2024
+Delhi,New Delhi,SmartGov_680,186,31,profit,2024
+Tamil Nadu,Chennai,PharmaBot_681,136,24,profit,2024
+Telangana,Hyderabad,HealthGrid_682,96,17,profit,2024
+Gujarat,Ahmedabad,ChemAI_683,116,20,profit,2024
+West Bengal,Kolkata,FinBengal_684,96,17,profit,2024
+Rajasthan,Jaipur,TourismAI_685,76,13,profit,2023
+Madhya Pradesh,Bhopal,EdTechCentral_686,76,14,profit,2024
+Uttar Pradesh,Noida,CloudNoida_687,126,22,profit,2023
+Kerala,Kochi,PortTech_688,76,14,profit,2024
+Punjab,Chandigarh,AgriPunjab_689,71,13,profit,2023
+Haryana,Gurugram,FinHaryana_690,136,23,profit,2023
+Bihar,Patna,AgriBihar_691,46,9,loss,2023
+Odisha,Bhubaneswar,SteelAI_692,86,15,profit,2023
+Assam,Guwahati,TeaTech_693,56,11,profit,2024
+Jharkhand,Ranchi,MineralAI_694,76,14,profit,2023
+Chhattisgarh,Bhilai,SteelTechCG_695,86,15,profit,2023
+Goa,Panaji,TourismGoa_696,46,9,profit,2024
+Uttarakhand,Dehradun,EdTechHills_697,56,11,profit,2023
+Himachal Pradesh,Shimla,TourismHP_698,51,10,profit,2024
+Andhra Pradesh,Visakhapatnam,PortAI_699,76,14,profit,2023
+Arunachal Pradesh,Itanagar,ForestAI_700,36,8,profit,2024
+Manipur,Imphal,HandicraftAI_701,41,9,profit,2024
+Meghalaya,Shillong,AgriMeghalaya_702,44,9,profit,2024
+Mizoram,Aizawl,BambooTech_703,39,8,profit,2024
+Nagaland,Kohima,AgriNaga_704,36,8,loss,2023
+Tripura,Agartala,HandicraftTripura_705,41,9,profit,2024
+Sikkim,Gangtok,MountainAgri_706,36,8,profit,2024
+Karnataka,Bangalore,GreenAI_707,86,15,loss,2023
+Karnataka,Bangalore,TextileAI_708,56,9,loss,2022
+Maharashtra,Mumbai,FoodChain_709,81,14,loss,2023
+Maharashtra,Pune,GreenBuild_710,61,11,loss,2023
+Delhi,New Delhi,GreenMobility_711,96,17,loss,2023
+Tamil Nadu,Chennai,FishTech_712,41,9,loss,2023
+Telangana,Hyderabad,CyberShield_713,106,19,loss,2023
+Gujarat,Surat,FashionTech_714,66,11,loss,2023
+West Bengal,Kolkata,GreenBuild_715,56,9,loss,2022
+Rajasthan,Jaipur,HandicraftX_716,46,9,loss,2023
+Madhya Pradesh,Jabalpur,LogiMP_717,51,9,loss,2023
+Uttar Pradesh,Kanpur,TextileUP_718,61,10,loss,2023
+Kerala,Kozhikode,EdTechKerala_719,66,11,loss,2023
+Punjab,Ludhiana,TextilePunjab_720,81,15,loss,2023
+Haryana,Panchkula,EdTechHry_721,66,11,loss,2023
+Bihar,Gaya,EdTechBihar_722,41,8,profit,2024
+Odisha,Cuttack,FishTech_723,51,9,loss,2023
+Assam,Dibrugarh,AgriAssam_724,46,8,loss,2023
+Jharkhand,Dhanbad,CoalTech_725,86,15,loss,2023
+Chhattisgarh,Raipur,AgriCG_726,56,11,loss,2023
+Goa,Margao,BeachTech_727,36,8,loss,2023
+Uttarakhand,Nainital,TourismAI_728,46,9,loss,2023
+Himachal Pradesh,Dharamshala,AgriHP_729,41,8,loss,2023
+Andhra Pradesh,Vijayawada,AgriAP_730,61,10,loss,2023
+Arunachal Pradesh,Bomdila,AgriHills_731,36,8,loss,2023
+Manipur,Imphal,TextileManipur_732,39,8,loss,2023
+Meghalaya,Tura,ForestTech_733,36,8,loss,2023
+Mizoram,Aizawl,BambooTech_734,36,8,loss,2023
+Nagaland,Kohima,AgriNaga_735,33,7,loss,2023
+Tripura,Agartala,HandicraftTripura_736,39,8,loss,2023
+Sikkim,Gangtok,TourismSikkim_737,36,8,loss,2023
+Karnataka,Bangalore,CloudEdge_738,222,35,profit,2024
